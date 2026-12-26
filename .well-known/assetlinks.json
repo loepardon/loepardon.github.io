@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.gkofficials.push",
       "sha256_cert_fingerprints": [
-        "B6:F4:7B:D0:06:C7:E4:1D:70:F1:AE:3D:28:58:BB:2B:5C:6D:0B:0D:A4:EF:B4:2A:6E:99:83:A8:AF:76:87:6F"
+        "B6:F4:7B:D0:06:C7:E4:1D:70:F1:AE:3D:28:58:BB:2B:5C:6D:0B:0D:A4:EF:B4:2A:6E:99:83:A8:AF:76:87:6F",
+        "92:53:A6:45:2C:A6:A6:DA:BA:1C:D0:D7:33:43:58:50:50:0D:E6:FA:2A:4C:9A:20:27:82:27:B6:CC:60:58:EF"
       ]
     }
   }
